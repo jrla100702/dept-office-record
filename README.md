@@ -15,3 +15,6 @@ Open a folder to find what you need. Copy a template before you fill it in.
 
 ## Contact
 Department Secretary · Department Office · Department of Sample Studies
+
+## Office Hour
+Office hours: Monday to Friday, 8:00 AM to 5:00 PM.
